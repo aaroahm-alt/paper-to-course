@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COURSE_TITLE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Per-course accent palette. Pick ONE from the comments below and
+       substitute all four values into ACCENT_MAIN / ACCENT_HOVER /
+       ACCENT_LIGHT / ACCENT_MUTED.
+
+       Vermillion (default):  #D94F30 / #C4432A / #FDEEE9 / #E8836C
+       Burnt ochre:           #C87F2C / #B36E22 / #FAEFDC / #D9A261
+       Deep teal:             #1F6B87 / #175772 / #DDEEF3 / #4B96B2
+       Forest green:          #2D7A4B / #225E3A / #DCEEE3 / #5FA27D
+       Muted plum:            #8B5A9F / #734685 / #F0E6F3 / #AC88BA
+  -->
+  <style>
+    :root {
+      --color-accent:       ACCENT_MAIN;
+      --color-accent-hover: ACCENT_HOVER;
+      --color-accent-light: ACCENT_LIGHT;
+      --color-accent-muted: ACCENT_MUTED;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Course navigation">
+    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+    <div class="nav-inner">
+      <span class="nav-title">COURSE_TITLE</span>
+      <div class="nav-dots" role="tablist">
+        NAV_DOTS
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- MODULES -->
+
+    <!-- FOOTER -->
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
